@@ -5,6 +5,7 @@
 />
 
 ## it’s me, it’s mi 🍓🙋🏻‍♀️
+My personal archives: https://miouz.com/
 
 **42 Paris · Linux, networks, infra & cybersecurity**
 
